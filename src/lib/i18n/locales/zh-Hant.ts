@@ -13,7 +13,7 @@ const zhHant: Dict = {
   "footer.source": "原始碼",
 
   // home
-  "home.metaDescription": "Stephen Daniel Okita — Auracare Health 的 CTO 暨共同創辦人，於 UC Berkeley 攻讀哲學。關於軟體、安全與系統的隨筆。",
+  "home.metaDescription": "Stephen Daniel Okita — Anima.ing 的創辦人，於 UC Berkeley 攻讀哲學。關於軟體、安全與系統的隨筆。",
   "home.whereIllBe": "我會出現的地方",
   "home.upcomingCount": "{count} 場即將到來",
   "home.loadMore": "載入更多",
@@ -25,7 +25,7 @@ const zhHant: Dict = {
   "home.loadingPrevious": "載入過往中…",
   "home.noPrevious": "沒有過往行程",
   "home.locationLine": "在",
-  "home.roleCtoCoFounder": "CTO 暨共同創辦人",
+  "home.roleFounder": "創辦人",
   "home.roleCoFounder": "共同創辦人",
   "home.rolePhilosophy": "哲學",
   "home.latestPost": "最新文章",
@@ -56,6 +56,7 @@ const zhHant: Dict = {
   "person.thisBlog": "這個網誌",
   "person.edu.ibFlag": "（IB）",
   "person.edu.ucbSubject": "資訊工程與哲學",
+  "person.role.founder": "創辦人",
   "person.role.ctoCoFounder": "CTO 暨共同創辦人",
   "person.role.coFounder": "共同創辦人",
   "person.role.writer": "作家",

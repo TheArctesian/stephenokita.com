@@ -28,9 +28,10 @@ export function toBcp47(language?: string[]): string {
 const AFFILIATIONS = [
 	{
 		'@type': 'Organization',
-		'@id': 'https://www.auracarehealth.com/#organization',
-		name: 'Auracare Health',
-		url: 'https://www.auracarehealth.com/'
+		'@id': 'https://anima.ing/#organization',
+		name: 'Anima.ing',
+		url: 'https://anima.ing/',
+		description: 'A personal cloud for the machines you already own, built for you and your agents.'
 	},
 	{
 		'@type': 'Organization',

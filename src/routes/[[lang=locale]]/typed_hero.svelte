@@ -108,13 +108,13 @@
 
   <div class="roles">
     <a
-      href="https://www.auracarehealth.com/"
+      href="https://anima.ing"
       target="_blank"
       rel="noopener noreferrer"
       class="role"
     >
-      <span class="role-position">{$t("home.roleCtoCoFounder")}</span>
-      <span class="role-at">Auracare Health</span>
+      <span class="role-position">{$t("home.roleFounder")}</span>
+      <span class="role-at">Anima.ing</span>
     </a>
     <a
       href="https://www.tfhumanity.org/"

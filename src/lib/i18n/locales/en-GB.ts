@@ -17,7 +17,7 @@ const enGB: Dict = {
   "footer.source": "source",
 
   // home
-  "home.metaDescription": "Stephen Daniel Okita — CTO & Co-founder at Auracare Health, Philosophy at UC Berkeley. Notes on software, security, and systems.",
+  "home.metaDescription": "Stephen Daniel Okita — Founder at Anima.ing, Philosophy at UC Berkeley. Notes on software, security, and systems.",
   "home.whereIllBe": "Where I'll be",
   "home.upcomingCount": "{count} upcoming",
   "home.loadMore": "Load more",
@@ -29,7 +29,7 @@ const enGB: Dict = {
   "home.loadingPrevious": "Loading previous…",
   "home.noPrevious": "No previous events",
   "home.locationLine": "In",
-  "home.roleCtoCoFounder": "CTO & Co-founder",
+  "home.roleFounder": "Founder",
   "home.roleCoFounder": "Co-founder",
   "home.rolePhilosophy": "Philosophy",
   "home.latestPost": "Latest Post",
@@ -60,6 +60,7 @@ const enGB: Dict = {
   "person.thisBlog": "This Blog",
   "person.edu.ibFlag": "(IB)",
   "person.edu.ucbSubject": "CS & Philosophy",
+  "person.role.founder": "Founder",
   "person.role.ctoCoFounder": "CTO &amp; Co-Founder",
   "person.role.coFounder": "Co-Founder",
   "person.role.writer": "Writer",
